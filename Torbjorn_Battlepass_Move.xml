@@ -1,0 +1,2557 @@
+<?xml version="1.0"?>
+<ArrayOfScriptAction xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ScriptAction xsi:type="LoopAction">
+    <Id>44fb53d5-2f95-4e48-9947-ea1382f4224c</Id>
+    <IsEnabled>true</IsEnabled>
+    <Type>Forever</Type>
+    <Count>5</Count>
+    <Actions>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>1001a6c5-af72-45a6-b7cd-2206220592fb</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>1058</MinDelay>
+        <MaxDelay>1065</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>39871c1a-6d52-41bb-9e56-61ee96dda987</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>ef7b5b32-b006-40b9-bc99-847ccf5f2919</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>495</MinDelay>
+        <MaxDelay>498</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>4d2d62ec-4e42-43ca-9904-eb6ac43281ce</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>d85308f8-ea8b-4dc8-bfa5-718bd812e2ad</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>bc30977b-4cab-4a0f-b967-65b0b07dc13c</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>45e76cea-1155-4bce-be90-c15765a99f02</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7cf8b6da-b0a8-48f3-9a87-ef6e2214ddea</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>683b9759-27b1-4f48-a004-1c2e0df6e3de</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>c31cb25b-f050-42f5-83e3-67f51d390ccf</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9cf4924f-f3e0-4a1f-bb6d-d97cbf7182aa</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>0b15a6d8-2df9-4d71-ae47-9433e6bba696</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>dc6013ae-76d0-418a-ae06-9a9764a16ab9</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f9871d1a-1fab-4610-892e-276da784ab60</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c96dc5fe-7999-4696-b6e1-5053105983a0</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>d7d69adf-69bd-45d0-98b3-d9b80138f871</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c880a0e2-ace6-4376-8870-dcfe8cd7fb59</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>34</MinDelay>
+        <MaxDelay>35</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>787ffefe-702d-442c-94b8-d941f1642698</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>51e49ac3-0c90-4ab0-9e22-ba636c7aa1d9</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f89f1ea1-d8a0-43ff-94e4-f48ccc6cccfa</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>7f881011-0bc8-426c-a792-fb1915dded25</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>4ec2819f-4ad5-4193-b3e2-a429a25c519c</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>cbfd634d-c16b-4692-b997-c19474ff3afc</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>1e3dfc96-1184-431e-b374-6b134333ee20</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>e1077342-7ff1-4053-a000-c77f2d1a4b6b</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>e19e556b-9abe-4f2e-878d-004849cadd4a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b3b1c4e7-b6cd-41d2-b5b9-a25086f063ce</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>738e9422-94ca-4a23-83f8-f61528a12522</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>cc46f56d-8f53-42f3-8b8b-0aad2fd40926</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>fcf2897e-1d55-4eda-a4f7-12078fdd06f2</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>16ae547a-fa98-4024-b894-4d00e1301682</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>90fe0a0e-f491-4508-aaf7-a44e8388f983</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>44ddc29e-77e8-4f1b-964c-0dd98a258c74</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>3136126d-33b4-4630-98ea-f27529addbbe</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>d3cd0706-da90-45cc-bcf2-cf511914f58c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7ca920b5-f144-4886-894e-797334d4d963</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>5a6e0253-c804-4a5d-9778-e9568fa91e80</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>d37677d9-6067-495a-a02d-71ad7e789742</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>f72bef77-b94c-4f3a-abbe-09923072f120</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>ef3a80d5-aec1-4e15-88b5-b2c4a1fcd8d9</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>1a243039-7a5e-41a3-b3e3-cf22aaeae772</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>b3a437ad-bfdd-4160-84ee-003ba5d496bf</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>2ae4ebf3-2c45-439e-9f22-f2f5b5828df3</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>d8f9d888-f2cc-4c34-92ae-9549f3456e4a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>aabe6ad9-c5da-4d82-8ea1-a95c25405530</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>01d409ba-90cc-4cae-8367-f3c6045d7209</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>de204580-71d0-4944-8218-6d1c4ebb9c98</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>5eaa8df4-3fe8-4d20-a2fa-12dcaa6924aa</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>4a4cf281-76a7-4fd9-a048-2d6a696f981c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>1ed5bab0-fd5a-49b2-83d0-0cf1a3c66c72</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>3571cf80-a65e-4480-8b6d-8b54c5983a11</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>6686533b-0ef7-4210-901c-38209d912a85</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>59bc08a8-255d-4804-8031-378d4d64c665</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>2f76a21a-e6ea-48b8-be36-30cc32a88e1a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c1fab089-3c58-40dc-b417-20de0a89df84</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>e5ba2dff-6d41-4ea2-aac2-56f76107f4b2</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>90270a67-f77d-42ba-b438-ae4ae862aa8b</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>28c5917b-a973-4ee5-a4d1-2d0a42f511ac</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b7e3b202-e26a-4299-a5ea-db085175022a</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>69a2104a-b6c3-4b2f-a0fe-6ab13ae5deda</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>de6f1510-1cae-48ed-917e-775cafd6ce26</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f1026f73-9082-4d24-911b-74382d2e1f4a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>71132270-a8f3-4035-aa7a-643e6cc91a0a</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>31</MinDelay>
+        <MaxDelay>32</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>72c8e4c6-6002-42ae-809b-12f4c75e7d89</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>8b9b9742-9956-4236-ad7e-9983940772d1</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>e5a934ac-c8bd-42ad-834d-06b7205a7d1e</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>218a4b45-f95e-4245-8c46-62f346a2518d</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>4e7cacc8-c8b9-4687-be38-dac4cd9567c4</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>22004fd7-e60b-4aa1-84af-a07ac4327447</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>49add4f0-8534-4b42-9eec-debec87ede01</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9cedafc0-d50d-4f98-b1c7-6237a65ec6be</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>c11f6339-7dd2-4eb9-b4d6-cee53a08aef4</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>23c877cb-313f-4bc0-bd25-31211839b02c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>31</MinDelay>
+        <MaxDelay>32</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>d6ee3958-929d-40fa-93e8-6f25f6323865</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>e225456b-caa2-4bb3-bcb9-31a556b4029a</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>ff5b4fb1-5a56-4e03-a6ac-30661364ffc1</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>3e20e615-f61a-49ec-baf4-1561de24ed00</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>b0e31e11-99b6-432c-b7b2-5a5e09b0f332</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>f1546f57-3c00-44f8-8113-38133f6b1af7</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>052b5c10-5ccd-4630-85d8-b7d3debf2f66</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>3c51ccfc-a639-48fd-90ab-6af6577e92d6</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>9f9faa69-38cd-43b1-979a-39a409a2b80f</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>bfc312ce-c458-40b8-9c22-98f768a8fcbf</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>027c2a01-a0ad-4493-8beb-39b8f89af0e3</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>8584d34e-0c9d-4746-a3d6-c25d26fe89a5</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>31</MinDelay>
+        <MaxDelay>32</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>d732737e-f76c-41fa-bf98-193fb8687e6f</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>a3ed800e-4c7f-45e7-91f7-c00ea15e0841</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>b4e9e51b-3f67-4c13-b214-f6c465dc85df</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>05da32a0-55ce-417e-bfa2-efa3a6725a78</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>9743647a-ec6c-4fa5-85d6-1be017e22b8c</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>5dee323c-3d0c-445d-b29d-b1a59e34e00c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>3e4d8c78-9675-4494-a284-38c2def14a53</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>51c0628e-ca95-43b6-ad2a-d1cb55d347a0</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>107efb49-e9e1-4247-83df-39564dbdc796</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9b5f7bb2-a49b-45dc-824f-5eed70dc5a86</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>51098e26-8a21-4923-8d26-8db84fa56aa9</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>32440250-879b-4ea5-9c90-deee29968dc9</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>a94b1f7e-ffcb-4b81-9746-be70ec0f1234</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>19d80fe4-56e4-4959-bc2e-ec26eeec474f</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>99531f5c-15e9-4d62-b494-2988a02b0ee5</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>32ca0cc7-9f40-464c-a244-d23c649721bd</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>34</MinDelay>
+        <MaxDelay>35</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>afcef2dc-af07-4d70-bd9c-53cd431b6a53</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>d0d0390e-aa67-4f78-94dd-d2d55af4f9ea</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>24d23b18-8f75-4bed-8603-52239c1d8253</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c4866781-faf4-441a-9186-b2534e9f4d37</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>ae15d118-ee30-45f3-81af-9047fdef9e5c</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>43a0e96b-8ed7-4c87-bcd3-64490a9d9275</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f793f36f-74c6-4e74-a40a-b94bbc684b1d</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c69d079d-a823-4c99-9a54-ea63e6d721fc</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>947d3a28-337a-4af0-833d-0866e88da4c2</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>082c02b4-1b41-4b52-97fe-44ba9a52835c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>34</MinDelay>
+        <MaxDelay>35</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>1f33df64-3afd-4d10-badd-7d6ca1ff01ee</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>465faef3-f3fe-45b7-859e-5739ca358ede</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>cbf17d38-0705-4c2c-b96e-f6183cb2aacf</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>23b101fc-bea9-4a1d-935b-dc99d633eac5</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>88ce98a5-f6bf-42ce-a977-751a6c274fb6</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>dcde35ac-2458-47af-9437-79d6483fe0fa</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>77c30bc1-7cad-4241-a5dc-0647d4db4d4d</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>fe15d9b3-b82f-428f-8682-897987526a77</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>5036eb93-deef-43d4-825f-22160268e54a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>21e7aba7-eaad-498a-8042-cea2c4e3b899</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>dacaafd0-54e2-4b73-8ce3-956336cb8c57</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>2d631deb-0524-4b02-9696-341ae961ebf8</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>86e4a88d-6347-435d-8f66-a3c238d40f11</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>dcd91e80-86e1-4045-97e7-2dd30a441a59</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>1bd30f78-4ffd-40c1-8fe1-517eabbaccfa</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>8b640268-a738-4340-9c17-2a72afe649de</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7f9140f9-eb47-49e2-8a6b-c3deff6e4606</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>afcebd9b-f212-46dd-8844-c0e9d3e4f72b</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>9635bb11-a848-43f0-a395-6658a47efff1</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>35fb649c-2131-402a-9c28-c06193f701cf</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>69c92d2c-cb72-4424-954c-9a2f9dbfc801</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>ded543f6-b4b4-4140-9ccf-74d315ad5762</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>4b889279-c1fb-4bee-baac-d8c93ca1d476</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>05e52648-3419-42b8-91a7-6682815e5d8e</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>10cb298f-bc75-4058-aa4e-1b5bdfd9ee1f</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9135d2a1-d52e-47de-a9c9-c44612554bd0</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7af0a2ea-b51e-4772-bb1e-2ae6421d5cb7</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>4889f9d5-9b21-4eac-b646-ae5407fdce02</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>3cc182d3-d4db-4125-a81a-855ce2867428</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>8433ee15-832e-4929-8244-532275eb3228</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>c014ea55-19ed-4bb1-a9d8-9aecd09908f7</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>dbb633d0-4b8f-4290-89b6-9f2e0c7607ba</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>617af519-7b06-4a8b-8df2-2a74642b5c42</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>276b1bc4-9df5-4a14-96e3-9b132873339e</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>e00026eb-3249-46b4-a1f9-362dd495c8b0</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>376df63d-86a2-48d9-b2d6-6177b827e03e</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>a853dbdc-2a0b-4f58-bcec-1c49e119a24c</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>663c6b16-89c7-48c2-b1f2-dc250c9ce3ca</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>c8e3af30-88f1-4686-a91f-140325b940ab</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>5009e0b2-ebe3-44f8-ae7d-03001f3e7973</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>2f5b1476-922a-477c-95f9-4fc38b6854a2</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c17f1e9d-d052-4d19-bb88-796b7b31f621</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7f332fad-2e50-4eae-897f-47d6365f77d7</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>acc312b4-7d9a-471b-981b-abbab07013f2</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f1d14c05-8425-4658-b970-66654aacd508</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>af5217e1-78f5-4a5e-90ff-468d4416d9f8</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>34</MinDelay>
+        <MaxDelay>35</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>404cefed-a52e-4eef-b251-00a5627daf83</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>a7fb303c-965c-4c8d-8502-f8063da8f0dc</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>7dfe87ea-a033-477b-bb54-790b65f093ed</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>6e2f5860-b06b-4417-ae80-1f48b33d7130</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>aeaaa7fa-7a89-477c-8186-4bc63a3ae6cb</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>2e690f09-0f73-4cb6-adb1-3d79a02859a1</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>ede5dfa7-2248-4a9b-a832-4e4fc93732fd</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>6198d994-fff8-4222-8983-4ba9b9f7e6ac</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>71d9c24a-7721-4424-844f-69dd0590a888</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>756d2592-829c-43fd-9a07-23c7bc6ac43b</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>64fa93c1-edf3-4617-8039-5c2353ea4802</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>6a5c348f-fe47-4bdd-affd-84b231b81eaa</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>953ffebe-ddfc-4c98-9493-5a97a1ef3365</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>33366b86-1542-4a1b-b878-d3d946fdd601</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>bdb3839a-5091-4022-8a90-5e4329134ff7</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>baddd247-829a-411b-9416-10cb06f18eba</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>9b308f57-9aea-41c5-a9f9-b973a335461a</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>358d3301-a440-4032-8e21-4abc242a67c2</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>096070b6-669b-49a0-8101-69003dae2377</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c3e0e889-44b8-44c0-9bb1-3d54c62b0d13</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f0e25601-eb1c-4331-bf60-cb2e64d1d275</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>2c54b8c0-8165-4a7d-8a6b-65c7428ff2fd</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>fb6bbdc4-ae2a-4a62-b8ba-c6b3cc0dfbc0</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>ff411a3d-5c97-492e-8cbb-a5a83de8f051</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f5a8428e-f963-4819-8740-48fe170196ef</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>6d728be5-4e6f-4bb5-843a-1560a39b3d08</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>31</MinDelay>
+        <MaxDelay>32</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>67d67070-0c39-4ffa-9b54-fa7b4c92c6b6</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>daf2b7c0-7a8c-4df2-aec6-9be0e5a16bbf</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>530d8899-7dea-413d-b9b6-658280014443</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>1f5c6e0b-c3cc-4e8a-b103-9a60682e7ad6</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>f5456511-88f7-4ee8-90b7-547b938c756b</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="LoopAction">
+        <Id>5281dfa5-f3de-49a7-bf43-3590a4f59bef</Id>
+        <IsEnabled>true</IsEnabled>
+        <Type>Count</Type>
+        <Count>5</Count>
+        <Actions />
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>04885873-0185-4865-b57e-eb214b551898</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>77fcaedb-7e74-461e-80e7-26c2411bead8</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>5f185eef-70bd-4b68-81e7-13f237c9c58f</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>b2bdb1fe-dc4c-41ec-ad62-7a4116aac14d</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>ae39156b-7104-4bd7-ab76-5c5a8aa09dbc</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>133be2c6-ca72-4eb4-8afa-45ea8cfeb8a6</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>315be753-ea06-4de5-9cb2-328a414ccc44</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>47021ede-9017-44f1-a467-3976b4f9fd35</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b7f645ed-75f8-4bae-b5c3-ffe6801437d6</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>20f6245c-6cd5-4d47-ab05-dc9ec011b976</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9ead70d1-ed8b-450f-b352-e44054a1dff9</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>61160dc9-7b12-4b1f-9772-6d65e1a5a5bc</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>9e6d4c82-5fd0-48a3-ab0b-749fd60474fb</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>33</MinDelay>
+        <MaxDelay>34</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>1ab94c9a-1f3c-410a-8edd-207f0053b0af</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b53fd810-31b6-4e98-9d51-2308fd404ff7</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>a752da2a-4f01-4770-acf3-aa43631e019b</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>651e2671-0d91-4602-8021-c3540c77fa7c</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>9100d606-3604-458c-ab2c-bc59d1eacc48</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>0c9a0ff4-4db5-4eb6-8065-e07401f4860d</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>34</MinDelay>
+        <MaxDelay>35</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>27d36e22-3ac0-4a2b-af99-0aa454e9f155</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>ee48e44a-9c6f-4de9-bf0a-075bd266fedf</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>32</MinDelay>
+        <MaxDelay>33</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>da5aad95-9533-4616-ac1c-25992b42ec84</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>f6b617c1-70ce-4635-9ecc-63ede03c9374</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>25</MinDelay>
+        <MaxDelay>26</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyUpAction">
+        <Id>9d4708f1-614c-4207-bec9-90c73dbc35c0</Id>
+        <Description>释放键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>02e58fde-0b26-488f-ada0-b90a5c009ca6</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>1109</MinDelay>
+        <MaxDelay>1110</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>0b317eb3-41c3-4c0f-8eef-df96cee9c708</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>21d22b67-795d-4d6c-bd1f-8f2f753207d0</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>280</MinDelay>
+        <MaxDelay>281</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyUpAction">
+        <Id>e8fe374a-0cfb-4af2-a5be-5313398aa523</Id>
+        <Description>释放键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b6a9a1e5-3ac8-4227-a795-5996fd93bd95</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>575</MinDelay>
+        <MaxDelay>576</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>37b4208c-0d46-432a-bb54-7fbbceba2403</Id>
+        <Description>按下键: Shift</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>LShiftKey</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>5cbe14d1-5e02-43d9-a32d-6764f983b399</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>204</MinDelay>
+        <MaxDelay>205</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyUpAction">
+        <Id>47beda3d-d211-4c64-aa06-e1c20be344b4</Id>
+        <Description>释放键: Shift</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>LShiftKey</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>94460bb6-9c56-4765-a52d-db40150eac9a</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>120000</MinDelay>
+        <MaxDelay>1064</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+    </Actions>
+  </ScriptAction>
+</ArrayOfScriptAction>
