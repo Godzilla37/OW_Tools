@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<ArrayOfScriptAction xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ScriptAction xsi:type="LoopAction">
+    <Id>c9347546-cadf-49c1-be6a-4a55e1744733</Id>
+    <IsEnabled>true</IsEnabled>
+    <Type>Forever</Type>
+    <Count>5</Count>
+    <Actions>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>c464fd8f-b671-4f47-b19b-a8582d51db26</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>434</MinDelay>
+        <MaxDelay>436</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>457a1111-f233-4902-91ee-e9140a13358d</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>12212b59-8519-4504-bd69-ad1bb427ad48</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>499</MinDelay>
+        <MaxDelay>500</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyUpAction">
+        <Id>be810560-8df3-45b1-8a97-26fc4cc5c6cf</Id>
+        <Description>释放键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>e44f59e3-650a-4fa7-912e-0bb326376b4e</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>4913</MinDelay>
+        <MaxDelay>4915</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyDownAction">
+        <Id>a05311ee-5ada-4c9e-a034-3a8da7d257ae</Id>
+        <Description>按下键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>4732c4f8-8ed0-4797-8a9f-8dfc480afe83</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>155</MinDelay>
+        <MaxDelay>156</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>false</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+      <ScriptAction xsi:type="KeyUpAction">
+        <Id>68caef34-585e-4751-a44f-35135dbc648e</Id>
+        <Description>释放键: W</Description>
+        <IsEnabled>true</IsEnabled>
+        <Key>W</Key>
+        <HardwareMode>false</HardwareMode>
+        <LogitechMode>false</LogitechMode>
+        <BackgroundMode>false</BackgroundMode>
+        <TargetWindow>
+          <FindMode>ByHandle</FindMode>
+        </TargetWindow>
+        <InputMode>Standard</InputMode>
+        <InterceptionMode>false</InterceptionMode>
+      </ScriptAction>
+      <ScriptAction xsi:type="DelayAction">
+        <Id>b710b2f0-41ef-47b2-b3f5-e73225728085</Id>
+        <IsEnabled>true</IsEnabled>
+        <MinDelay>120000</MinDelay>
+        <MaxDelay>1000</MaxDelay>
+        <IsRandom>false</IsRandom>
+        <UseHighPrecision>true</UseHighPrecision>
+        <PreciseDelay>0</PreciseDelay>
+      </ScriptAction>
+    </Actions>
+  </ScriptAction>
+</ArrayOfScriptAction>
